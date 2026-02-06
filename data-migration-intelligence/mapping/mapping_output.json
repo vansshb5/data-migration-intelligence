@@ -1,0 +1,32 @@
+[
+    {
+        "source_column": "user_id",
+        "target_column": "customer_id",
+        "confidence": 0.9,
+        "reason": "Enterprise synonym match"
+    },
+    {
+        "source_column": "fname",
+        "target_column": null,
+        "confidence": 0,
+        "reason": "No suitable match found"
+    },
+    {
+        "source_column": "lname",
+        "target_column": null,
+        "confidence": 0,
+        "reason": "No suitable match found"
+    },
+    {
+        "source_column": "email",
+        "target_column": "email",
+        "confidence": 0.95,
+        "reason": "Exact name match"
+    },
+    {
+        "source_column": "dob",
+        "target_column": "birth_date",
+        "confidence": 0.9,
+        "reason": "Enterprise synonym match"
+    }
+]

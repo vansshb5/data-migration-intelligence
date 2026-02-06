@@ -1,0 +1,15 @@
+{
+    "row_count": {
+        "source": 2,
+        "target": 2,
+        "match": true
+    },
+    "null_counts": {
+        "customer_id": 0,
+        "full_name": 2,
+        "email": 0,
+        "birth_date": 0
+    },
+    "duplicate_primary_keys": 0,
+    "status": "PASS"
+}

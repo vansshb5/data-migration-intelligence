@@ -1,0 +1,30 @@
+[
+    { 
+        "source_row": [
+            1,
+            "John",
+            "Doe",
+            "john@example.com",
+            "1995-05-12"
+        ],
+        "transformations": [
+            "Mapped user_id to customer_id",
+            "Mapped email to email",
+            "Renamed dob to birth_date"
+        ]
+    },
+    {
+        "source_row": [
+            2,
+            "Jane",
+            "Smith",
+            "jane@example.com",
+            "1998-08-21"
+        ],
+        "transformations": [
+            "Mapped user_id to customer_id",
+            "Mapped email to email",
+            "Renamed dob to birth_date"
+        ]
+    }
+]

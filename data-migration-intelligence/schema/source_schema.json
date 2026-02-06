@@ -1,0 +1,40 @@
+{
+    "database": "source",
+    "tables": [
+        {
+            "table_name": "users",
+            "columns": [
+                {
+                    "name": "user_id",
+                    "type": "INTEGER",
+                    "nullable": true,
+                    "primary_key": 1
+                },
+                {
+                    "name": "fname",
+                    "type": "TEXT",
+                    "nullable": true,
+                    "primary_key": 0
+                },
+                {
+                    "name": "lname",
+                    "type": "TEXT",
+                    "nullable": true,
+                    "primary_key": 0
+                },
+                {
+                    "name": "email",
+                    "type": "TEXT",
+                    "nullable": true,
+                    "primary_key": 0
+                },
+                {
+                    "name": "dob",
+                    "type": "DATE",
+                    "nullable": true,
+                    "primary_key": 0
+                }
+            ]
+        }
+    ]
+}

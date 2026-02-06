@@ -1,0 +1,5 @@
+sqlalchemy
+pandas
+scikit-learn
+streamlit
+plotly

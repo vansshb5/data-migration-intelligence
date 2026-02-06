@@ -1,0 +1,2 @@
+“We use a hybrid mapping strategy — deterministic enterprise rules first, followed by semantic similarity as a fallback.
+Each mapping includes a confidence score and a human-readable reason to support auditability.”
